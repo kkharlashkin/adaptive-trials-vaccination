@@ -10,3 +10,6 @@ results/*.pkl
 results/*.npy
 scratch/
 *.egg-info/
+notebooks/simulation_output/
+notebooks/tables/
+notebooks/figures/
