@@ -9,3 +9,4 @@ report/*.html
 results/*.pkl
 results/*.npy
 scratch/
+*.egg-info/
