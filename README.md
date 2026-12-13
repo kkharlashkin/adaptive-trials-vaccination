@@ -1,0 +1,1 @@
+# Adaptive trials for vaccination
