@@ -121,7 +121,7 @@ The design follows the ADEMP structure of @morris2019. **Aims.** To compare the 
 import pandas as pd
 from IPython.display import Markdown
 
-table = pd.read_csv("tables/table1_price_list.csv")
+table = pd.read_csv("../results/table1_price_list.csv")
 
 
 def coverage_text(coverage, valid):
