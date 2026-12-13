@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/adaptive_trials/__init__.py
+src/adaptive_trials/bandits.py
+src/adaptive_trials/config.py
+src/adaptive_trials/estimators.py
+src/adaptive_trials/plotting.py
+src/adaptive_trials/regret.py
+src/adaptive_trials/simulate.py
+src/adaptive_trials.egg-info/PKG-INFO
+src/adaptive_trials.egg-info/SOURCES.txt
+src/adaptive_trials.egg-info/dependency_links.txt
+src/adaptive_trials.egg-info/top_level.txt
