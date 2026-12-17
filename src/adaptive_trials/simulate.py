@@ -3,9 +3,10 @@ from dataclasses import dataclass
 import numpy as np
 import pandas as pd
 
-from adaptive_trials.config import K, TRUE_RATES, SAMPLE_SIZES, N_BATCHES
+from adaptive_trials.config import N_BATCHES, SAMPLE_SIZES, TRUE_RATES, K
 from adaptive_trials.designs import DESIGNS
 from adaptive_trials.metrics import experiment_regret
+
 
 @dataclass
 class Trial:

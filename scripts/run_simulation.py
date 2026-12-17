@@ -6,11 +6,11 @@ Set QUICK_RUN = True in src/adaptive_trials/config.py for a quick 200-replicatio
 """
 import pandas as pd
 
-from adaptive_trials.config import N_SIM, SEED, FIG_DIR, RESULTS_DIR
+from adaptive_trials.config import FIG_DIR, N_SIM, RESULTS_DIR, SEED
 from adaptive_trials.estimators import ESTIMATORS
-from adaptive_trials.metrics import regret_table, summarise_regret, summarise, price_list
-from adaptive_trials.plotting import set_style, plot_bias_coverage
-from adaptive_trials.simulate import run_trials, apply_estimator
+from adaptive_trials.metrics import price_list, regret_table, summarise, summarise_regret
+from adaptive_trials.plotting import plot_bias_coverage, set_style
+from adaptive_trials.simulate import apply_estimator, run_trials
 
 
 def main():

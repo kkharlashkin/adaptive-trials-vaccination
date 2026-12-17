@@ -3,6 +3,7 @@ import pandas as pd
 
 from adaptive_trials.config import GAPS, THETA, Z
 
+
 def experiment_regret(trial):
     """Expected vaccinations lost compared with assigning everyone the best arm.
 

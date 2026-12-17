@@ -1,6 +1,7 @@
 import numpy as np
 
-from adaptive_trials.config import K, CHATBOT, ONE_WAY
+from adaptive_trials.config import CHATBOT, ONE_WAY, K
+
 
 def estimate_dm(trial):
     """Difference in sample means (chatbot minus one-way) with the textbook standard error.
@@ -152,7 +153,10 @@ def adaptively_weighted_mean(trial, arm, prediction):
     return estimate, variance
 
 def estimate_aw_aipw(trial):
-    """Adaptively weighted AIPW estimate of θ (separate weights per arm). Returns (estimate, se)."""
+    """Adaptively weighted AIPW estimate of θ (separate weights per arm).
+
+    Returns (estimate, se).
+    """
     prediction = prediction_from_earlier_batches(trial)
     mean_chatbot, var_chatbot = adaptively_weighted_mean(trial, CHATBOT, prediction)
     mean_one_way, var_one_way = adaptively_weighted_mean(trial, ONE_WAY, prediction)

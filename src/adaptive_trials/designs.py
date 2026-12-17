@@ -2,7 +2,8 @@ import numpy as np
 from scipy import stats
 from scipy.integrate import trapezoid
 
-from adaptive_trials.config import K, FLOOR_EXPONENT
+from adaptive_trials.config import FLOOR_EXPONENT, K
+
 
 def thompson_probabilities(vaccinated, not_vaccinated, grid_size=2_000):
     """Probability that each arm is the best one under its Beta posterior.

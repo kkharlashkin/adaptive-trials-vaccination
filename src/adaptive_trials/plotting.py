@@ -3,16 +3,17 @@ import numpy as np
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 
-from adaptive_trials.config import ARMS, K, CONTROL, ONE_WAY, CHATBOT, N_BATCHES, SAMPLE_SIZES, Z
+from adaptive_trials.config import ARMS, CHATBOT, CONTROL, N_BATCHES, ONE_WAY, SAMPLE_SIZES, K, Z
 from adaptive_trials.designs import DESIGNS
 from adaptive_trials.estimators import ESTIMATOR_ORDER
 from adaptive_trials.simulate import simulate_trial
+
 
 def set_style():
     """Black-and-white chart style, readable in print."""
     plt.rcParams.update({
         "figure.dpi": 110,
-            "font.size": 11,             # large enough to stay readable when scaled to 80% page width
+            "font.size": 11,             # readable when scaled to 80% page width
             "axes.titlesize": 12,
             "axes.labelsize": 11,
             "legend.fontsize": 10,
@@ -45,7 +46,8 @@ def plot_assignment_paths(seed, n_total=25_000):
     fig, axes = plt.subplots(1, 3, figsize=(11, 3.5), sharey=True)
     batches = np.arange(1, N_BATCHES + 1)
     for ax, (name, design) in zip(axes, DESIGNS.items()):
-        trial = simulate_trial(design, n_total, N_BATCHES, np.random.default_rng([seed, n_total, 0]))
+        rng = np.random.default_rng([seed, n_total, 0])
+        trial = simulate_trial(design, n_total, N_BATCHES, rng)
         for arm in range(K):
             ax.plot(batches, trial.e[:, arm], ls=ARM_LINES[arm], marker=ARM_MARKERS[arm],
                     color="black", mfc="white", lw=1.5, label=ARMS[arm])
